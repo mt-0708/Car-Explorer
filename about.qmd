@@ -57,6 +57,7 @@ kable(dataset_overview)
 ## Author & Course Information
 
 - **Author:** Mayah Torres ([`@mt-0708`](https://github.com/mt-0708))
+- **Email:** <m.torresespinosa30@ncf.edu>
 - **Project GitHub Repository:** <https://github.com/mt-0708/Car-Explorer>
 - **Course Background:** Built as a data science final project following [*Preceptor's Primer for Bayesian Data Science*](https://ppbds.github.io/primer/) using R, the tidyverse, Quarto, and GitHub Pages.
 
